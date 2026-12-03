@@ -1,0 +1,14 @@
+[package]
+name = "seb-config"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+base64.workspace = true
+roxmltree = "0.20"
+seb-filter = { path = "../seb-filter" }
+seb-native = { path = "../seb-native" }
+seb-security = { path = "../seb-security" }
+serde.workspace = true
+serde_json.workspace = true

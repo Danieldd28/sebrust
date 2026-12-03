@@ -1,0 +1,12 @@
+/build/
+/target/
+/dist/
+/packaging/arch/pkg/
+/packaging/arch/src/
+/*.pkg.tar.zst
+/packaging/arch/*.pkg.tar.zst
+/.vscode/
+/.idea/
+/.clangd/
+/compile_commands.json
+.codex

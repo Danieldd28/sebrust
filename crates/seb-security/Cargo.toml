@@ -1,0 +1,13 @@
+[package]
+name = "seb-security"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+gio = "0.18"
+glib = "0.18"
+libc.workspace = true
+seb-native = { path = "../seb-native" }
+serde.workspace = true
+serde_json.workspace = true

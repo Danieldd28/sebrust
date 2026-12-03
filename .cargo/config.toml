@@ -1,0 +1,6 @@
+[build]
+rustflags = [
+    "-C", "target-cpu=native",
+    "-C", "link-arg=-Wl,-z,pack-relative-relocs",
+    "-C", "link-arg=-Wl,--as-needed",
+]

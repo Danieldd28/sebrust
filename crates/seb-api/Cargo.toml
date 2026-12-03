@@ -1,0 +1,18 @@
+[package]
+name = "seb-api"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Native Safe Exam Browser automation API: .seb config, SEB Server, and a CDP-driven browser"
+
+[[bin]]
+name = "seb-api"
+path = "src/main.rs"
+
+[dependencies]
+base64.workspace = true
+libc.workspace = true
+seb-config = { path = "../seb-config" }
+seb-native = { path = "../seb-native" }
+serde.workspace = true
+serde_json.workspace = true

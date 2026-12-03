@@ -1,0 +1,10 @@
+[package]
+name = "seb-filter"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+regex.workspace = true
+seb-native = { path = "../seb-native" }
+serde.workspace = true
